@@ -1,0 +1,3 @@
+{"ActivityLogClient": {"w": "logs", "k": "setLogs", "A": "isLoading", "C": "setIsLoading", "S": "totalPages", "D": "setTotalPages", "_": "selectedLog", "z": "setSelectedLog", "P": "showFilters", "O": "setShowFilters", "T": "monthRange", "q": "page", "U": "filters", "V": "fetchLogs", "G": "getActionClassName", "e#1": "value", "e#2": "value", "e#3": "value", "e#4": "user", "e#5": "date", "e#6": "date", "e#7": "log"},
+ "ActivityLogClient>V": {"e": "pageNumber"},
+ "ActivityLogClient>G": {"e": "action"}}

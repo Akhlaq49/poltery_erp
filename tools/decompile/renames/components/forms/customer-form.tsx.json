@@ -1,0 +1,3 @@
+{"*": {"y": "customerSchema"},
+ "CustomerForm": {"c": "isSaving", "b": "setIsSaving", "E": "customerType", "O": "onSubmit", "D": "customerMode", "I": "title", "e": "value"},
+ "CustomerForm>O": {"e#1": "values", "t": "phones", "e#2": "phone"}}

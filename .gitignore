@@ -1,0 +1,16 @@
+# dependencies and build output
+node_modules/
+bin/
+obj/
+frontend/dist/
+*.log
+
+# secrets and local state
+.env
+.env.*
+tools/cookie-*.txt
+tools/shots*/
+
+# scratch files left over from decompiling the original build
+deps.json
+fringe.txt

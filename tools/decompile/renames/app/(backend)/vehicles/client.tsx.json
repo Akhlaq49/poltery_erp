@@ -1,0 +1,4 @@
+{"*": {"Comp": "VehicleList"},
+ "Comp": {"i": "editingVehicle", "n": "setEditingVehicle", "d": "isFormOpen", "o": "setIsFormOpen", "h": "archiveId", "m": "setArchiveId", "w": "archiveName", "A": "setArchiveName", "k": "canEdit", "C": "canDelete", "e#1": "vehicle", "a": "index", "e#2": "open", "e#3": "open"},
+ "VehiclesClient": {"v": "isCreateOpen", "g": "setIsCreateOpen", "f": "isSearching", "N": "setIsSearching", "$": "showFilters", "M": "setShowFilters", "O": "searchValue", "R": "setSearchValue", "_": "canCreate", "L": "totalPages", "P": "activeFilters", "F": "activeFilterCount", "e#1": "value", "K": "handleDelete", "e#2": "event", "a#1": "value", "s": "timeout", "e#3": "filter", "a#2": "value"},
+ "VehiclesClient>K": {"e": "id"}}

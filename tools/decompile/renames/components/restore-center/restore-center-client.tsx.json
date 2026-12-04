@@ -1,0 +1,3 @@
+{"RestoreCenterClient": {"a": "items", "k": "setItems", "C": "isLoading", "A": "setIsLoading", "z": "restoringId", "S": "setRestoringId", "I": "totalPages", "B": "setTotalPages", "L": "showFilters", "E": "setShowFilters", "P": "confirmItem", "_": "setConfirmItem", "O": "page", "M": "entity", "F": "fetchItems", "Y": "handleRestore", "e#1": "value", "e#2": "item", "e#3": "entityType"},
+ "RestoreCenterClient>F": {"t": "pageNumber"},
+ "RestoreCenterClient>Y": {"t": "item"}}

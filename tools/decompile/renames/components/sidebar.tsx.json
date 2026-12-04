@@ -1,0 +1,33 @@
+{
+ "*": {
+  "R": "navigation",
+  "O": "canView"
+ },
+ "Sidebar": {
+  "o": "isMobileOpen",
+  "m": "setIsMobileOpen",
+  "h": "expandedGroups",
+  "p": "setExpandedGroups",
+  "e#1": "expanded",
+  "a#1": "item",
+  "e#2": "child",
+  "x": "visibleNavigation",
+  "a#2": "item",
+  "t": "visibleChildren",
+  "a#3": "child",
+  "e#3": "item",
+  "a#4": "isExpanded",
+  "l": "hasActiveChild",
+  "e#4": "child",
+  "a#5": "groupName",
+  "e#5": "groups",
+  "e#6": "name",
+  "e#7": "child",
+  "a#6": "isActive",
+  "a#7": "isCurrent"
+ },
+ "O": {
+  "e": "user",
+  "a": "resource"
+ }
+}

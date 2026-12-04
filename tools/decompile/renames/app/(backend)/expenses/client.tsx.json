@@ -1,0 +1,9 @@
+{"*": {"A": "ExpensesTable", "hasPermission2": "checkPermission"},
+ "A": {"o": "editingExpense", "d": "setEditingExpense", "u": "archiveId", "h": "setArchiveId", "m": "archiveName", "x": "setArchiveName", "S": "canEdit", "E": "canDelete", "D": "showActions", "e#1": "expense", "e#2": "total", "t": "expense", "e#3": "open", "e#4": "open"},
+ "ExpensesClient": {"R": "isFormOpen", "F": "setIsFormOpen", "W": "showFilters", "$": "setShowFilters", "Z": "dateMode", "X": "setDateMode", "ee": "canCreate", "et": "canExport", "es": "totalPages", "en": "currentMode", "ea": "handleFilterChange", "er": "handleDelete", "el": "typeFilter", "ei": "vehicleFilter", "ec": "employeeFilter", "eo": "paymentMethodFilter", "ed": "expenseTypeOptions", "eu": "vehicleOptions", "e#1": "vehicle", "eh": "employeeOptions", "e#2": "employee", "em": "getExportColumns", "ex": "handleExportExcel", "ep": "handleExportPDF", "e#3": "value", "e#4": "date", "e#5": "date", "e#6": "date", "e#7": "value", "e#8": "value", "e#9": "value", "e#10": "value", "e#11": "nextPage", "e#12": "nextSize"},
+ "ExpensesClient>ea": {"e": "key", "t": "value"},
+ "ExpensesClient>er": {"e": "id"},
+ "ExpensesClient>em>accessor": {"e": "expense"},
+ "ExpensesClient>em>format": {"e": "amount"},
+ "ExpensesClient>ex": {"t#1": "columns", "s": "totalAmount", "e#1": "sum", "t#2": "expense", "n": "totalsRow", "e#2": "column"},
+ "ExpensesClient>ep": {"t#1": "columns", "s": "totalAmount", "e#1": "sum", "t#2": "expense", "n": "headerLines", "e#2": "typeLabel", "e#3": "option", "e#4": "vehicle", "e#5": "item", "e#6": "employee", "e#7": "item", "a": "fromDate", "r": "toDate", "l": "date", "i": "totalsRow", "e#8": "column"}}

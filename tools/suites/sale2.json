@@ -1,0 +1,22 @@
+[
+ {"m":"POST","p":"/api/b2c-purchase","b":{"mode":"OFFAL","purchaseDate":"2026-11-17","vendorId":"cmph1z8g10g8g7rjtgb00g45t","weightKg":"800","ratePerKg":"300"},"ignore":["id","createdAt","updatedAt","entryDate","purchaseNumber"],"save":"pp","db":true},
+ {"m":"POST","p":"/api/b2c-sale","b":{"mode":"OFFAL","saleDate":"2026-11-17","customerId":"cmph2b3b20i4x7rjtq2q31fob","vehicleId":"cmph42s580oaq7rjt9tdo3g69","weightKg":"200.5","ratePerKg":"350","receivedAmount":"20000","paymentMethod":"CASH","depositAccountId":"cmorem12a0001v1jtliu9pw2v","notes":"sale-{{S}}"},"ignore":["id","createdAt","updatedAt","entryDate","saleNumber"],"save":"s1","db":true},
+ {"m":"POST","p":"/api/b2c-sale","b":{"mode":"OFFAL","saleDate":"2026-11-17","customerId":"cmph2b3b20i4x7rjtq2q31fob","weightKg":"99999999","ratePerKg":"350"}},
+ {"p":"/api/b2c-sale/check-stock?mode=OFFAL&date=2026-11-17"},
+ {"p":"/api/b2c-sale/check-stock?mode=OFFAL&date=2026-11-17&excludeSaleId={{ID:s1}}"},
+ {"p":"/api/b2c-sale/{{ID:s1}}?mode=OFFAL","ignore":["id","createdAt","updatedAt","entryDate","saleNumber","reference","paymentNumber","paymentId","b2cSaleId","journalEntryId"]},
+ {"p":"/api/b2c-sale?mode=OFFAL&suffix={{ID:s1}}","ignore":["id"]},
+ {"m":"PUT","p":"/api/b2c-sale/{{ID:s1}}?mode=OFFAL","b":{"weightKg":"150","receivedAmount":"10000","paymentMethod":"BANK","depositAccountId":"cmorem12g0002v1jt9p7n2sf1","notes":"sale2-{{S}}"},"ignore":["id","createdAt","updatedAt","entryDate","saleNumber"],"db":true},
+ {"m":"POST","p":"/api/payments/customer","b":{"mode":"OFFAL","date":"2026-11-17","customerId":"cmph2b3b20i4x7rjtq2q31fob","transactionId":"{{ID:s1}}","amount":"5000","paymentMethod":"CASH","depositAccountId":"cmorem12a0001v1jtliu9pw2v","notes":"rcpt-{{S}}"},"ignore":["id","createdAt","updatedAt","paymentNumber","reference","journalEntryId","b2cSaleId"],"save":"r1","db":true},
+ {"m":"POST","p":"/api/payments/customer","b":{"mode":"OFFAL","date":"2026-11-17","customerId":"cmph2b3b20i4x7rjtq2q31fob","transactionId":"{{ID:s1}}","amount":"999999"}},
+ {"m":"PUT","p":"/api/b2c-sale/{{ID:s1}}?mode=OFFAL","b":{"customerId":"cmq9njtkz2yyv4gjtyymhyq2g"}},
+ {"m":"PUT","p":"/api/b2c-sale/{{ID:s1}}?mode=OFFAL","b":{"weightKg":"10","ratePerKg":"350"}},
+ {"p":"/api/payments/customer/{{ID:r1}}?mode=OFFAL","ignore":["id","createdAt","updatedAt","paymentNumber","reference","journalEntryId","paymentId","transactionId","b2cSaleId"]},
+ {"p":"/api/payments/transactions?type=CUSTOMER&personId=cmph2b3b20i4x7rjtq2q31fob&mode=OFFAL","ignore":["id","number"]},
+ {"m":"PUT","p":"/api/payments/customer?mode=OFFAL","b":{"id":"{{ID:r1}}","date":"2026-11-16","customerId":"cmph2b3b20i4x7rjtq2q31fob","transactionId":"{{ID:s1}}","amount":"4000","paymentMethod":"ONLINE","depositAccountId":"cmorem12g0002v1jt9p7n2sf1","onlineReference":"OL1","notes":"rcpt2-{{S}}"},"ignore":["id","createdAt","updatedAt","reference","paymentId","b2cSaleId"],"db":true},
+ {"p":"/api/ledger/balance?entityId=cmph2b3b20i4x7rjtq2q31fob&type=CUSTOMER&mode=OFFAL"},
+ {"p":"/api/ledger/balance?entityId=cmph1z8g10g8g7rjtgb00g45t&type=VENDOR&mode=OFFAL"},
+ {"p":"/api/ledger/entry?id={{ID:r1}}&mode=OFFAL","ignore":["id","createdAt","updatedAt"]},
+ {"m":"DELETE","p":"/api/b2c-sale/{{ID:s1}}?mode=OFFAL","ignore":["id","createdAt","updatedAt","entryDate","saleNumber"],"db":true},
+ {"m":"DELETE","p":"/api/b2c-purchase/{{ID:pp}}?mode=OFFAL","ignore":["id","createdAt","updatedAt","entryDate","purchaseNumber"],"db":true}
+]

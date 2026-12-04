@@ -1,0 +1,6 @@
+@Poultry.Api_HostAddress = http://localhost:5079
+
+GET {{Poultry.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

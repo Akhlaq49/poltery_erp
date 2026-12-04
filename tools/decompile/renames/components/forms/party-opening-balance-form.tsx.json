@@ -1,0 +1,2 @@
+{"PartyOpeningBalanceForm": {"y": "isSaving", "k": "setIsSaving", "C": "openingBalanceDate", "O": "setOpeningBalanceDate", "I": "partyMode", "D": "partyLabel", "B": "onSubmit", "E": "title"},
+ "PartyOpeningBalanceForm>B": {"e#1": "values", "s": "amount", "e#2": "url"}}

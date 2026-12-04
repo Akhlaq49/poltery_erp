@@ -1,0 +1,8 @@
+{"*": {"CompG": "CustomerList", "Comp": "AddCustomerButton"},
+ "CompG": {"N": "editingCustomer", "v": "setEditingCustomer", "y": "openingBalanceCustomer", "f": "setOpeningBalanceCustomer", "b": "isFormOpen", "C": "setIsFormOpen", "w": "isOpeningBalanceOpen", "S": "setIsOpeningBalanceOpen", "A": "archiveId", "k": "setArchiveId", "T": "archiveName", "$": "setArchiveName", "P": "canEdit", "E": "canDelete", "O": "isAdmin", "e#1": "customer", "e#2": "type", "e#3": "open", "e#4": "open", "e#5": "open"},
+ "Comp": {"e": "open", "s": "setOpen"},
+ "CustomersClient": {"M": "isSearching", "U": "setIsSearching", "z": "showFilters", "H": "setShowFilters", "V": "searchValue", "q": "setSearchValue", "Q": "canCreate", "W": "canExport", "Z": "totalPages", "G": "typeFilter", "X": "cityFilter", "K": "cityOptions", "e#1": "city", "ee": "activeFilterCount", "e#2": "count", "s#1": "active", "es": "handleFilterChange", "ea": "handleDelete", "et": "getExportColumns", "el": "handleExportExcel", "er": "handleExportPDF", "e#3": "event", "s#2": "value", "a": "timeout", "e#4": "value", "e#5": "value", "e#6": "nextPage", "e#7": "nextSize"},
+ "CustomersClient>es": {"e": "key", "s": "value"},
+ "CustomersClient>ea": {"e": "id"},
+ "CustomersClient>et>accessor": {"e": "customer"},
+ "CustomersClient>er": {"s": "headerLines"}}

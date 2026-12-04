@@ -1,0 +1,3 @@
+{"*": {"b": "employeeSchema"},
+ "EmployeeForm": {"w": "isSaving", "C": "setIsSaving", "I": "salaryType", "L": "vehicleId", "M": "role", "e#1": "isPredefinedRole", "D": "onSubmit", "z": "employeeMode", "$": "title", "e#2": "value", "e#3": "value", "e#4": "value", "e#5": "vehicle"},
+ "EmployeeForm>D": {"e": "values", "t": "resolvedRole"}}

@@ -1,0 +1,2 @@
+{"RateUpdateDialog": {"$": "isSaving", "C": "setIsSaving", "T": "rate", "R": "setRate", "A": "totalWeight", "e#1": "total", "a": "record", "E": "handleApply", "F": "title", "e#2": "event"},
+ "RateUpdateDialog>E": {"e#1": "newRate", "r": "failures", "s": "updatedCount", "a": "record", "i": "url", "l": "body", "e#2": "summary"}}

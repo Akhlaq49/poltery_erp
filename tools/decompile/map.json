@@ -1,0 +1,1124 @@
+{
+ "comment": "Module id (original client build) -> import source and export names. keys: minified export key -> real name. member: namespace import name (shadcn style). default: default-import name for direct use.",
+ "modules": {
+  "284": {
+   "from": "@radix-ui/react-alert-dialog",
+   "member": "AlertDialogPrimitive",
+   "names": {
+    "bL": "Root",
+    "ZL": "Portal",
+    "hJ": "Overlay",
+    "UC": "Content",
+    "hE": "Title",
+    "VY": "Description",
+    "rc": "Action",
+    "ZD": "Cancel",
+    "l9": "Trigger"
+   }
+  },
+  "622": {
+   "from": "tailwind-merge",
+   "names": {
+    "QP": "twMerge"
+   }
+  },
+  "1310": {
+   "from": "@/lib/export",
+   "names": {
+    "P7": "exportToExcel",
+    "bj": "exportSectionsToExcel",
+    "Q7": "exportToPDF",
+    "Kw": "exportSectionsToPDF"
+   },
+   "app": true,
+   "path": "lib/export.ts",
+   "defaultName": "Export"
+  },
+  "1745": {
+   "from": "@/components/rate-update-dialog",
+   "names": {
+    "a": "RateUpdateDialog"
+   },
+   "app": true,
+   "path": "components/rate-update-dialog.tsx",
+   "defaultName": "RateUpdateDialog"
+  },
+  "1934": {
+   "from": "zustand",
+   "names": {
+    "v": "create"
+   }
+  },
+  "2544": {
+   "from": "@/components/forms/expense-form",
+   "names": {
+    "N": "ExpenseForm"
+   },
+   "app": true,
+   "path": "components/forms/expense-form.tsx",
+   "defaultName": "ExpenseForm"
+  },
+  "3064": {
+   "from": "@/components/forms/mode-transfer-form",
+   "names": {
+    "t": "ModeTransferForm"
+   },
+   "app": true,
+   "path": "components/forms/mode-transfer-form.tsx",
+   "defaultName": "ModeTransferForm"
+  },
+  "3712": {
+   "from": "@/app/(backend)/trial-balance/client",
+   "names": {},
+   "app": true,
+   "path": "app/(backend)/trial-balance/client.tsx",
+   "defaultName": "TrialBalanceClient"
+  },
+  "4474": {
+   "from": "@/components/ui/button",
+   "names": {
+    "r": "buttonVariants",
+    "$": "Button"
+   },
+   "app": true,
+   "path": "components/ui/button.tsx",
+   "defaultName": "Button"
+  },
+  "5095": {
+   "from": "@/app/(auth)/login/client",
+   "names": {},
+   "app": true,
+   "path": "app/(auth)/login/client.tsx",
+   "defaultName": "LoginClient"
+  },
+  "5772": {
+   "from": "@/components/image",
+   "default": "Image",
+   "names": {
+    "default": "default"
+   }
+  },
+  "6697": {
+   "from": "@/components/forms/sale-form",
+   "names": {
+    "S": "SaleForm"
+   },
+   "app": true,
+   "path": "components/forms/sale-form.tsx",
+   "defaultName": "SaleForm"
+  },
+  "7202": {
+   "from": "@/app/(backend)/vendors/client",
+   "names": {},
+   "app": true,
+   "path": "app/(backend)/vendors/client.tsx",
+   "defaultName": "VendorsClient"
+  },
+  "7400": {
+   "from": "@/components/forms/employee-form",
+   "names": {
+    "N": "EmployeeForm"
+   },
+   "app": true,
+   "path": "components/forms/employee-form.tsx",
+   "defaultName": "EmployeeForm"
+  },
+  "8646": {
+   "from": "@/lib/business-mode",
+   "names": {
+    "ME": "getActiveBusinessModeOptions",
+    "zl": "getActiveBusinessModes",
+    "cq": "isActiveBusinessMode",
+    "bU": "hasMultipleBusinessModes",
+    "$g": "getDefaultBusinessMode",
+    "ax": "getBusinessModeLabel",
+    "Ow": "getBusinessModeDisplayLabel",
+    "Ay": "getBusinessModeBadgeClassName",
+    "gH": "getBusinessModeSubtleClassName",
+    "Yg": "normalizeBusinessMode"
+   },
+   "app": true,
+   "path": "lib/business-mode.ts",
+   "defaultName": "BusinessMode"
+  },
+  "8678": {
+   "from": "@radix-ui/react-switch",
+   "member": "SwitchPrimitive",
+   "names": {
+    "bL": "Root",
+    "zi": "Thumb"
+   }
+  },
+  "9277": {
+   "from": "@/lib/utils",
+   "names": {
+    "cn": "cn",
+    "rc": "formatCurrency",
+    "ck": "formatWeight",
+    "$c": "toKilograms",
+    "Yq": "formatDate",
+    "qH": "formatPhone"
+   },
+   "app": true,
+   "path": "lib/utils.ts",
+   "defaultName": "Utils"
+  },
+  "11377": {
+   "from": "@/lib/accounting/amounts",
+   "names": {
+    "d1": "AMOUNT_TOLERANCE",
+    "$o": "isZeroAmount",
+    "m9": "absoluteAmount",
+    "fw": "lineAmount",
+    "jM": "lineAmount"
+   },
+   "app": true,
+   "path": "lib/accounting/amounts.ts",
+   "defaultName": "Amounts"
+  },
+  "11932": {
+   "from": "@/components/filter-toggle",
+   "names": {
+    "F": "FilterToggle"
+   },
+   "app": true,
+   "path": "components/filter-toggle.tsx",
+   "defaultName": "FilterToggle"
+  },
+  "12115": {
+   "from": "react",
+   "keepKeys": true
+  },
+  "12982": {
+   "from": "@/app/(backend)/employees/client",
+   "names": {},
+   "app": true,
+   "path": "app/(backend)/employees/client.tsx",
+   "defaultName": "EmployeesClient"
+  },
+  "12984": {
+   "from": "@/components/header",
+   "names": {
+    "Header": "Header"
+   },
+   "app": true,
+   "path": "components/header.tsx",
+   "defaultName": "Header"
+  },
+  "13280": {
+   "from": "jspdf-autotable",
+   "default": "autoTable",
+   "names": {
+    "Ay": "default"
+   }
+  },
+  "14801": {
+   "from": "cmdk",
+   "names": {
+    "uB": "Command"
+   }
+  },
+  "14897": {
+   "from": "@radix-ui/react-progress",
+   "member": "ProgressPrimitive",
+   "names": {
+    "bL": "Root",
+    "C1": "Indicator"
+   }
+  },
+  "15306": {
+   "from": "@/components/ui/tabs",
+   "names": {
+    "tU": "Tabs",
+    "j7": "TabsList",
+    "Xi": "TabsTrigger",
+    "av": "TabsContent"
+   },
+   "app": true,
+   "path": "components/ui/tabs.tsx",
+   "defaultName": "Tabs"
+  },
+  "15435": {
+   "from": "date-fns",
+   "names": {
+    "GP": "format"
+   }
+  },
+  "15967": {
+   "from": "xlsx",
+   "namespace": "XLSX"
+  },
+  "17104": {
+   "from": "@/components/forms/owner-withdrawal-form",
+   "names": {
+    "z": "OwnerWithdrawalForm"
+   },
+   "app": true,
+   "path": "components/forms/owner-withdrawal-form.tsx",
+   "defaultName": "OwnerWithdrawalForm"
+  },
+  "18460": {
+   "from": "class-variance-authority",
+   "names": {
+    "F": "cva"
+   }
+  },
+  "18831": {
+   "from": "jspdf",
+   "names": {
+    "Ay": "jsPDF"
+   }
+  },
+  "19644": {
+   "from": "@/components/print-header",
+   "names": {
+    "L": "PrintHeader"
+   },
+   "app": true,
+   "path": "components/print-header.tsx",
+   "defaultName": "PrintHeader"
+  },
+  "20073": {
+   "from": "@/lib/current-month-range",
+   "names": {
+    "h": "getCurrentMonthRange"
+   },
+   "app": true,
+   "path": "lib/current-month-range.ts",
+   "defaultName": "CurrentMonthRange"
+  },
+  "21942": {
+   "from": "@/components/theme-provider",
+   "names": {
+    "ThemeProvider": "ThemeProvider"
+   },
+   "app": true,
+   "path": "components/theme-provider.tsx",
+   "defaultName": "ThemeProvider"
+  },
+  "22844": {
+   "from": "@/lib/settings-sections",
+   "names": {
+    "vc": "SETTINGS_SECTIONS",
+    "ki": "SETTINGS_SECTION_PERMISSIONS",
+    "AS": "SETTINGS_SECTION_LABELS",
+    "yz": "SETTINGS_PERMISSION_LIST",
+    "Qv": "canAccessSettings"
+   },
+   "app": true,
+   "path": "lib/settings-sections.ts",
+   "defaultName": "SettingsSections"
+  },
+  "23511": {
+   "from": "@/components/ui/skeleton",
+   "names": {
+    "E": "Skeleton"
+   },
+   "app": true,
+   "path": "components/ui/skeleton.tsx",
+   "defaultName": "Skeleton"
+  },
+  "23624": {
+   "from": "@/components/ui/drawer",
+   "names": {
+    "R": "Drawer"
+   },
+   "app": true,
+   "path": "components/ui/drawer.tsx",
+   "defaultName": "Drawer"
+  },
+  "24666": {
+   "from": "@/app/(backend)/profit/client",
+   "names": {},
+   "app": true,
+   "path": "app/(backend)/profit/client.tsx",
+   "defaultName": "ProfitClient"
+  },
+  "25959": {
+   "from": "@/lib/navigation",
+   "keepKeys": true
+  },
+  "26202": {
+   "from": "@/lib/accounting/rounding",
+   "names": {
+    "CS": "roundProduct",
+    "Dz": "amountsChanged"
+   },
+   "app": true,
+   "path": "lib/accounting/rounding.ts",
+   "defaultName": "Rounding"
+  },
+  "26518": {
+   "from": "@/components/ui/select",
+   "names": {
+    "l6": "Select",
+    "yv": "SelectValue",
+    "bq": "SelectTrigger",
+    "gC": "SelectContent",
+    "eb": "SelectItem",
+    "h": "SelectScrollUpButton",
+    "x": "SelectScrollDownButton"
+   },
+   "app": true,
+   "path": "components/ui/select.tsx",
+   "defaultName": "Select"
+  },
+  "27240": {
+   "from": "zod",
+   "names": {
+    "Ik": "object",
+    "Yj": "string",
+    "k5": "enum",
+    "eu": "literal"
+   },
+   "member": "z"
+  },
+  "27331": {
+   "from": "@/components/sidebar",
+   "names": {
+    "Sidebar": "Sidebar"
+   },
+   "app": true,
+   "path": "components/sidebar.tsx",
+   "defaultName": "Sidebar"
+  },
+  "27860": {
+   "from": "date-fns",
+   "names": {
+    "m": "formatDistanceToNow"
+   }
+  },
+  "29483": {
+   "from": "@radix-ui/react-dialog",
+   "member": "DialogPrimitive",
+   "names": {
+    "bL": "Root",
+    "l9": "Trigger",
+    "ZL": "Portal",
+    "hJ": "Overlay",
+    "UC": "Content",
+    "bm": "Close",
+    "hE": "Title",
+    "VY": "Description"
+   }
+  },
+  "29722": {
+   "from": "clsx",
+   "names": {
+    "$": "clsx"
+   }
+  },
+  "29759": {
+   "from": "react-day-picker",
+   "names": {
+    "a": "getDefaultClassNames"
+   }
+  },
+  "29832": {
+   "from": "@/components/forms/vendor-form",
+   "names": {
+    "$": "VendorForm"
+   },
+   "app": true,
+   "path": "components/forms/vendor-form.tsx",
+   "defaultName": "VendorForm"
+  },
+  "32001": {
+   "from": "@/components/print-styles",
+   "names": {
+    "y": "PrintStyles"
+   },
+   "app": true,
+   "path": "components/print-styles.tsx",
+   "defaultName": "PrintStyles"
+  },
+  "32750": {
+   "from": "@/components/auth/reset-password-form",
+   "names": {},
+   "app": true,
+   "path": "components/auth/reset-password-form.tsx",
+   "defaultName": "ResetPasswordForm"
+  },
+  "33329": {
+   "from": "@/app/(auth)/forgot-password/client",
+   "names": {},
+   "app": true,
+   "path": "app/(auth)/forgot-password/client.tsx",
+   "defaultName": "ForgotPasswordClient"
+  },
+  "33546": {
+   "from": "@hookform/resolvers/zod",
+   "names": {
+    "u": "zodResolver"
+   }
+  },
+  "34377": {
+   "from": "@/components/pagination",
+   "names": {
+    "d": "Pagination"
+   },
+   "app": true,
+   "path": "components/pagination.tsx",
+   "defaultName": "Pagination"
+  },
+  "34692": {
+   "from": "@/lib/permissions",
+   "names": {
+    "e": "PERMISSIONS"
+   },
+   "app": true,
+   "path": "lib/permissions.ts",
+   "defaultName": "Permissions"
+  },
+  "34780": {
+   "from": "@/lib/entity-labels",
+   "names": {
+    "k": "getEntityLabel"
+   },
+   "app": true,
+   "path": "lib/entity-labels.ts",
+   "defaultName": "EntityLabels"
+  },
+  "35440": {
+   "from": "@/components/forms/vehicle-form",
+   "names": {
+    "L": "VehicleForm"
+   },
+   "app": true,
+   "path": "components/forms/vehicle-form.tsx",
+   "defaultName": "VehicleForm"
+  },
+  "36376": {
+   "from": "@radix-ui/react-tooltip",
+   "member": "TooltipPrimitive",
+   "names": {
+    "Kq": "Provider",
+    "bL": "Root",
+    "l9": "Trigger",
+    "ZL": "Portal",
+    "UC": "Content",
+    "i3": "Arrow"
+   }
+  },
+  "36746": {
+   "from": "@/app/(backend)/ledger/client",
+   "names": {},
+   "app": true,
+   "path": "app/(backend)/ledger/client.tsx",
+   "defaultName": "LedgerClient"
+  },
+  "38291": {
+   "from": "@/components/ui/badge",
+   "names": {
+    "E": "Badge",
+    "d": "badgeVariants"
+   },
+   "app": true,
+   "path": "components/ui/badge.tsx",
+   "defaultName": "Badge"
+  },
+  "39092": {
+   "from": "styled-jsx/style",
+   "default": "JSXStyle"
+  },
+  "39459": {
+   "from": "@/lib/permission-utils",
+   "names": {
+    "_": "hasPermission"
+   },
+   "app": true,
+   "path": "lib/permission-utils.ts",
+   "defaultName": "PermissionUtils"
+  },
+  "39493": {
+   "from": "@/lib/prisma-enums",
+   "keepKeys": true
+  },
+  "39540": {
+   "from": "@/components/ui/textarea",
+   "names": {
+    "T": "Textarea"
+   },
+   "app": true,
+   "path": "components/ui/textarea.tsx",
+   "defaultName": "Textarea"
+  },
+  "39658": {
+   "from": "@/components/ui/input",
+   "names": {
+    "p": "Input"
+   },
+   "app": true,
+   "path": "components/ui/input.tsx",
+   "defaultName": "Input"
+  },
+  "40088": {
+   "from": "@/components/ui/calendar",
+   "names": {
+    "V": "Calendar",
+    "m": "CalendarDayButton"
+   },
+   "app": true,
+   "path": "components/ui/calendar.tsx",
+   "defaultName": "Calendar"
+  },
+  "40287": {
+   "from": "@radix-ui/react-select",
+   "member": "SelectPrimitive",
+   "names": {
+    "bL": "Root",
+    "WT": "Value",
+    "l9": "Trigger",
+    "In": "Icon",
+    "ZL": "Portal",
+    "UC": "Content",
+    "LM": "Viewport",
+    "q7": "Item",
+    "VF": "ItemIndicator",
+    "p4": "ItemText",
+    "PP": "ScrollUpButton",
+    "wn": "ScrollDownButton"
+   }
+  },
+  "41183": {
+   "from": "@/lib/payment-method",
+   "names": {
+    "Gk": "formatAccountLabel",
+    "mk": "filterSettlementAccounts"
+   },
+   "app": true,
+   "path": "lib/payment-method.ts",
+   "defaultName": "PaymentMethod"
+  },
+  "41559": {
+   "from": "@/components/archive-dialog",
+   "names": {
+    "O": "ArchiveDialog"
+   },
+   "app": true,
+   "path": "components/archive-dialog.tsx",
+   "defaultName": "ArchiveDialog"
+  },
+  "42442": {
+   "from": "@radix-ui/react-slot",
+   "names": {
+    "DX": "Slot"
+   }
+  },
+  "42938": {
+   "from": "@/hooks/use-url-filters",
+   "names": {
+    "y": "useUrlFilters"
+   },
+   "app": true,
+   "path": "hooks/use-url-filters.ts",
+   "defaultName": "UseUrlFilters"
+  },
+  "43447": {
+   "from": "@/components/ui/dropdown-menu",
+   "names": {
+    "rI": "DropdownMenu",
+    "ty": "DropdownMenuTrigger",
+    "SQ": "DropdownMenuContent",
+    "_2": "DropdownMenuItem",
+    "hO": "DropdownMenuCheckboxItem",
+    "lp": "DropdownMenuLabel",
+    "mB": "DropdownMenuSeparator"
+   },
+   "app": true,
+   "path": "components/ui/dropdown-menu.tsx",
+   "defaultName": "DropdownMenu"
+  },
+  "47279": {
+   "from": "@radix-ui/react-checkbox",
+   "member": "CheckboxPrimitive",
+   "names": {
+    "bL": "Root",
+    "C1": "Indicator"
+   }
+  },
+  "52581": {
+   "from": "@/components/forms/cash-bank-transfer-form",
+   "names": {
+    "d": "CashBankTransferForm"
+   },
+   "app": true,
+   "path": "components/forms/cash-bank-transfer-form.tsx",
+   "defaultName": "CashBankTransferForm"
+  },
+  "52985": {
+   "from": "@/app/(frontend)/offline/page",
+   "names": {},
+   "app": true,
+   "path": "app/(frontend)/offline/page.tsx",
+   "defaultName": "OfflinePage"
+  },
+  "55212": {
+   "from": "@/lib/date-format",
+   "names": {
+    "iR": "formatDateForInput"
+   },
+   "app": true,
+   "path": "lib/date-format.ts",
+   "defaultName": "DateFormat"
+  },
+  "57486": {
+   "from": "@/app/(auth)/signup/client",
+   "names": {},
+   "app": true,
+   "path": "app/(auth)/signup/client.tsx",
+   "defaultName": "SignupClient"
+  },
+  "57518": {
+   "from": "@radix-ui/react-tabs",
+   "member": "TabsPrimitive",
+   "names": {
+    "bL": "Root",
+    "B8": "List",
+    "l9": "Trigger",
+    "UC": "Content"
+   }
+  },
+  "57894": {
+   "from": "@/components/forms/party-adjustment-form",
+   "names": {
+    "g": "PartyAdjustmentForm"
+   },
+   "app": true,
+   "path": "components/forms/party-adjustment-form.tsx",
+   "defaultName": "PartyAdjustmentForm"
+  },
+  "60788": {
+   "from": "vaul",
+   "names": {
+    "_s": "Drawer"
+   }
+  },
+  "61108": {
+   "from": "@radix-ui/react-dropdown-menu",
+   "member": "DropdownMenuPrimitive",
+   "names": {
+    "bL": "Root",
+    "l9": "Trigger",
+    "ZL": "Portal",
+    "UC": "Content",
+    "q7": "Item",
+    "H_": "CheckboxItem",
+    "VF": "ItemIndicator",
+    "JU": "Label",
+    "wv": "Separator"
+   }
+  },
+  "61420": {
+   "from": "@/app/pwa-register",
+   "names": {
+    "PWARegister": "PWARegister"
+   },
+   "app": true,
+   "path": "app/pwa-register.tsx",
+   "defaultName": "PwaRegister"
+  },
+  "61549": {
+   "from": "@/components/ui/sonner",
+   "names": {
+    "Toaster": "Toaster"
+   },
+   "app": true,
+   "path": "components/ui/sonner.tsx",
+   "defaultName": "Sonner"
+  },
+  "61991": {
+   "from": "@/components/ui/separator",
+   "names": {
+    "w": "Separator"
+   },
+   "app": true,
+   "path": "components/ui/separator.tsx",
+   "defaultName": "Separator"
+  },
+  "62061": {
+   "from": "@/components/ui/date-picker",
+   "names": {
+    "l": "DatePicker"
+   },
+   "app": true,
+   "path": "components/ui/date-picker.tsx",
+   "defaultName": "DatePicker"
+  },
+  "62489": {
+   "from": "@/components/ui/popover",
+   "names": {
+    "AM": "Popover",
+    "Wv": "PopoverTrigger",
+    "hl": "PopoverContent"
+   },
+   "app": true,
+   "path": "components/ui/popover.tsx",
+   "defaultName": "Popover"
+  },
+  "63482": {
+   "from": "@/components/bulk-import-dialog",
+   "names": {
+    "y": "BulkImportDialog"
+   },
+   "app": true,
+   "path": "components/bulk-import-dialog.tsx",
+   "defaultName": "BulkImportDialog"
+  },
+  "64108": {
+   "from": "@/components/forms/customer-form",
+   "names": {
+    "v": "CustomerForm"
+   },
+   "app": true,
+   "path": "components/forms/customer-form.tsx",
+   "defaultName": "CustomerForm"
+  },
+  "66609": {
+   "from": "sonner",
+   "names": {
+    "oR": "toast",
+    "l$": "Toaster"
+   }
+  },
+  "67198": {
+   "from": "@radix-ui/react-popover",
+   "member": "PopoverPrimitive",
+   "names": {
+    "bL": "Root",
+    "l9": "Trigger",
+    "ZL": "Portal",
+    "UC": "Content"
+   }
+  },
+  "68372": {
+   "from": "react-day-picker",
+   "names": {
+    "h": "DayPicker"
+   }
+  },
+  "70460": {
+   "from": "next-themes",
+   "names": {
+    "D": "useTheme",
+    "N": "ThemeProvider"
+   }
+  },
+  "70521": {
+   "from": "@/components/ui/alert-dialog",
+   "names": {
+    "Lt": "AlertDialog",
+    "EO": "AlertDialogContent",
+    "wd": "AlertDialogHeader",
+    "ck": "AlertDialogFooter",
+    "r7": "AlertDialogTitle",
+    "$v": "AlertDialogDescription",
+    "Rx": "AlertDialogAction",
+    "Zr": "AlertDialogCancel",
+    "c": "AlertDialogPortal",
+    "d": "AlertDialogOverlay"
+   },
+   "app": true,
+   "path": "components/ui/alert-dialog.tsx",
+   "defaultName": "AlertDialog"
+  },
+  "71283": {
+   "from": "@/components/forms/payment-form",
+   "names": {
+    "x": "PaymentForm"
+   },
+   "app": true,
+   "path": "components/forms/payment-form.tsx",
+   "defaultName": "PaymentForm"
+  },
+  "71760": {
+   "from": "@/contexts/settings-context",
+   "names": {
+    "SettingsProvider": "SettingsProvider",
+    "t": "useSettings"
+   },
+   "app": true,
+   "path": "contexts/settings-context.tsx",
+   "defaultName": "SettingsContext"
+  },
+  "72150": {
+   "from": "@/app/(backend)/sales/client",
+   "names": {},
+   "app": true,
+   "path": "app/(backend)/sales/client.tsx",
+   "defaultName": "SalesClient"
+  },
+  "73321": {
+   "from": "@/lib/navigation",
+   "keepKeys": true
+  },
+  "74350": {
+   "from": "@/components/ui/dialog",
+   "names": {
+    "lG": "Dialog",
+    "Cf": "DialogContent",
+    "c7": "DialogHeader",
+    "L3": "DialogTitle",
+    "rr": "DialogDescription",
+    "d": "DialogPortal",
+    "l": "DialogOverlay"
+   },
+   "app": true,
+   "path": "components/ui/dialog.tsx",
+   "defaultName": "Dialog"
+  },
+  "74922": {
+   "from": "@/app/(backend)/customers/client",
+   "names": {},
+   "app": true,
+   "path": "app/(backend)/customers/client.tsx",
+   "defaultName": "CustomersClient"
+  },
+  "75916": {
+   "from": "@/lib/api-error",
+   "names": {
+    "S": "getErrorMessageFromResponse",
+    "h": "getErrorMessage"
+   },
+   "app": true,
+   "path": "lib/api-error.ts",
+   "defaultName": "ApiError"
+  },
+  "78256": {
+   "from": "@/app/(backend)/purchases/client",
+   "names": {},
+   "app": true,
+   "path": "app/(backend)/purchases/client.tsx",
+   "defaultName": "PurchasesClient"
+  },
+  "79382": {
+   "from": "@/app/(backend)/cash-bank-ledger/client",
+   "names": {},
+   "app": true,
+   "path": "app/(backend)/cash-bank-ledger/client.tsx",
+   "defaultName": "CashBankLedgerClient"
+  },
+  "79792": {
+   "from": "@/components/ui/label",
+   "names": {
+    "J": "Label"
+   },
+   "app": true,
+   "path": "components/ui/label.tsx",
+   "defaultName": "Label"
+  },
+  "79984": {
+   "from": "@/components/ui/card",
+   "names": {
+    "Zp": "Card",
+    "aR": "CardHeader",
+    "ZB": "CardTitle",
+    "BT": "CardDescription",
+    "Wu": "CardContent"
+   },
+   "app": true,
+   "path": "components/ui/card.tsx",
+   "defaultName": "Card"
+  },
+  "83328": {
+   "from": "@/components/activity-log/activity-log-client",
+   "names": {
+    "ActivityLogClient": "ActivityLogClient"
+   },
+   "app": true,
+   "path": "components/activity-log/activity-log-client.tsx",
+   "defaultName": "ActivityLogClient"
+  },
+  "83509": {
+   "from": "@/components/forms/purchase-form",
+   "names": {
+    "y": "PurchaseForm"
+   },
+   "app": true,
+   "path": "components/forms/purchase-form.tsx",
+   "defaultName": "PurchaseForm"
+  },
+  "83786": {
+   "from": "@/components/ui/table",
+   "names": {
+    "XI": "Table",
+    "A0": "TableHeader",
+    "BF": "TableBody",
+    "Hj": "TableRow",
+    "nd": "TableHead",
+    "nA": "TableCell"
+   },
+   "app": true,
+   "path": "components/ui/table.tsx",
+   "defaultName": "Table"
+  },
+  "84375": {
+   "from": "@radix-ui/react-avatar",
+   "member": "AvatarPrimitive",
+   "names": {
+    "bL": "Root",
+    "H4": "Fallback"
+   }
+  },
+  "84437": {
+   "from": "@/components/ui/checkbox",
+   "names": {
+    "S": "Checkbox"
+   },
+   "app": true,
+   "path": "components/ui/checkbox.tsx",
+   "defaultName": "Checkbox"
+  },
+  "84700": {
+   "from": "@/components/ui/command",
+   "names": {
+    "q": "Command"
+   },
+   "app": true,
+   "path": "components/ui/command.tsx",
+   "defaultName": "Command"
+  },
+  "85697": {
+   "from": "@/app/(backend)/settings/client",
+   "names": {},
+   "app": true,
+   "path": "app/(backend)/settings/client.tsx",
+   "defaultName": "SettingsClient"
+  },
+  "87358": {
+   "from": "@/lib/process",
+   "default": "process"
+  },
+  "89088": {
+   "from": "@/components/forms/account-opening-balance-form",
+   "names": {
+    "B": "AccountOpeningBalanceForm"
+   },
+   "app": true,
+   "path": "components/forms/account-opening-balance-form.tsx",
+   "defaultName": "AccountOpeningBalanceForm"
+  },
+  "89406": {
+   "from": "@/app/(backend)/vehicles/client",
+   "names": {},
+   "app": true,
+   "path": "app/(backend)/vehicles/client.tsx",
+   "defaultName": "VehiclesClient"
+  },
+  "89527": {
+   "from": "@/contexts/business-mode-context",
+   "names": {
+    "BusinessModeProvider": "BusinessModeProvider",
+    "$": "useBusinessMode"
+   },
+   "app": true,
+   "path": "contexts/business-mode-context.tsx",
+   "defaultName": "BusinessModeContext"
+  },
+  "89803": {
+   "from": "@radix-ui/react-separator",
+   "member": "SeparatorPrimitive",
+   "names": {
+    "b": "Root"
+   }
+  },
+  "90466": {
+   "from": "@/components/ui/switch",
+   "names": {
+    "d": "Switch"
+   },
+   "app": true,
+   "path": "components/ui/switch.tsx",
+   "defaultName": "Switch"
+  },
+  "91459": {
+   "from": "@/components/ui/tooltip",
+   "names": {
+    "Bc": "TooltipProvider",
+    "m_": "Tooltip",
+    "k$": "TooltipTrigger",
+    "ZI": "TooltipContent"
+   },
+   "app": true,
+   "path": "components/ui/tooltip.tsx",
+   "defaultName": "Tooltip"
+  },
+  "91760": {
+   "from": "@radix-ui/react-label",
+   "member": "LabelPrimitive",
+   "names": {
+    "b": "Root"
+   }
+  },
+  "92556": {
+   "from": "@/lib/string-case",
+   "names": {
+    "a": "toConstantCase",
+    "w": "toTitleCase"
+   },
+   "app": true,
+   "path": "lib/string-case.ts",
+   "defaultName": "StringCase"
+  },
+  "94146": {
+   "from": "@/app/(backend)/no-access/page",
+   "names": {},
+   "app": true,
+   "path": "app/(backend)/no-access/page.tsx",
+   "defaultName": "NoAccessPage"
+  },
+  "94608": {
+   "from": "@/lib/permission-utils-client",
+   "names": {
+    "_": "hasPermission"
+   },
+   "app": true,
+   "path": "lib/permission-utils-client.ts",
+   "defaultName": "PermissionUtilsClient"
+  },
+  "96576": {
+   "from": "@/components/restore-center/restore-center-client",
+   "names": {
+    "RestoreCenterClient": "RestoreCenterClient"
+   },
+   "app": true,
+   "path": "components/restore-center/restore-center-client.tsx",
+   "defaultName": "RestoreCenterClient"
+  },
+  "98001": {
+   "from": "@/components/forms/party-opening-balance-form",
+   "names": {
+    "l": "PartyOpeningBalanceForm"
+   },
+   "app": true,
+   "path": "components/forms/party-opening-balance-form.tsx",
+   "defaultName": "PartyOpeningBalanceForm"
+  },
+  "98500": {
+   "from": "@/components/link",
+   "default": "Link"
+  },
+  "98628": {
+   "from": "@/app/(backend)/expenses/client",
+   "names": {},
+   "app": true,
+   "path": "app/(backend)/expenses/client.tsx",
+   "defaultName": "ExpensesClient"
+  },
+  "98681": {
+   "from": "@/components/dashboard-client",
+   "names": {
+    "DashboardClient": "DashboardClient"
+   },
+   "app": true,
+   "path": "components/dashboard-client.tsx",
+   "defaultName": "DashboardClient"
+  },
+  "99003": {
+   "from": "react-hook-form",
+   "names": {
+    "mN": "useForm"
+   }
+  }
+ }
+}

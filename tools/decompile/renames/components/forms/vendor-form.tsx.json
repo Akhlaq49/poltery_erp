@@ -1,0 +1,3 @@
+{"*": {"y": "vendorSchema"},
+ "VendorForm": {"o": "isSaving", "b": "setIsSaving", "E": "onSubmit", "P": "vendorMode", "R": "title"},
+ "VendorForm>E": {"e#1": "values", "s": "phones", "e#2": "phone"}}

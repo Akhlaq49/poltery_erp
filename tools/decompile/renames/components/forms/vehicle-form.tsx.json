@@ -1,0 +1,3 @@
+{"*": {"N": "vehicleSchema"},
+ "VehicleForm": {"d": "isSaving", "y": "setIsSaving", "A": "vehicleType", "E": "onSubmit", "F": "vehicleMode", "V": "title", "e": "value"},
+ "VehicleForm>E": {"e": "values"}}

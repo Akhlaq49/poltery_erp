@@ -1,0 +1,3 @@
+{"OwnerWithdrawalForm": {"I": "contextMode", "M": "isSaving", "T": "setIsSaving", "O": "isLoaded", "P": "setIsLoaded", "D": "date", "$": "setDate", "F": "balanceInfo", "B": "setBalanceInfo", "V": "balanceRequestId", "q": "isEditing", "U": "activeMode", "L": "accountId", "X": "dateValue", "Z": "selectableAccounts", "e#1": "account", "_": "accountOptions", "e#2": "account", "H": "resetForm", "Y": "fetchBalance", "Q": "onSubmit", "ee": "title", "e#3": "nextOpen", "e#4": "selected", "e#5": "value"},
+ "OwnerWithdrawalForm>Y": {"e#1": "selectedAccountId", "a": "silent", "t": "targetAccountId", "s": "requestId", "e#2": "previous"},
+ "OwnerWithdrawalForm>Q": {"e": "values", "t": "amount"}}

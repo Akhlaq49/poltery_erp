@@ -1,0 +1,4 @@
+{"*": {"Comp": "EmployeeList"},
+ "Comp": {"o": "archiveId", "c": "setArchiveId", "d": "archiveName", "m": "setArchiveName", "h": "canEdit", "u": "canDelete", "e#1": "employee", "a": "index", "e#2": "open"},
+ "EmployeesClient": {"y": "isSearching", "j": "setIsSearching", "g": "isFormOpen", "f": "setIsFormOpen", "A": "editingEmployee", "D": "setEditingEmployee", "z": "showFilters", "$": "setShowFilters", "_": "searchValue", "I": "setSearchValue", "P": "canCreate", "W": "canEdit", "H": "totalPages", "q": "activeFilters", "F": "activeFilterCount", "e#1": "value", "V": "handleDelete", "e#2": "event", "a#1": "value", "s": "timeout", "e#3": "filter", "a#2": "value", "e#4": "employee", "e#5": "open"},
+ "EmployeesClient>V": {"e": "id"}}

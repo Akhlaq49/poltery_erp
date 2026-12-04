@@ -1,0 +1,19 @@
+[
+ {"m":"POST","p":"/api/b2c-purchase","b":{"mode":"B2C","purchaseDate":"2026-11-17","vendorId":"cmosnguaz008f6mjt8j2ezuyv","vehicleId":"cmovhjntk005n4ijt0cgmoiqc","weightKg":"1234.567","ratePerKg":"321.5","paidAmount":"100000","paymentMethod":"CASH","paymentAccountId":"cmorem12a0001v1jtliu9pw2v","notes":" first-{{S}} "},"ignore":["id","createdAt","updatedAt","entryDate","purchaseNumber"],"save":"p1","db":true},
+ {"m":"POST","p":"/api/b2c-purchase","b":{"mode":"B2C","purchaseDate":"2026-11-17","vendorId":"cmosnguaz008f6mjt8j2ezuyv","weightKg":500,"ratePerKg":300,"paidAmount":1000,"paymentMethod":"BANK"},"db":true},
+ {"m":"POST","p":"/api/b2c-purchase","b":{"mode":"B2C","purchaseDate":"2026-11-17","vendorId":"cmosnguaz008f6mjt8j2ezuyv","weightKg":500,"ratePerKg":300,"paidAmount":1000,"paymentMethod":"CHEQUE","paymentAccountId":"cmorem12g0002v1jt9p7n2sf1","chequeNumber":"CHQ1","chequeBank":"Meezan","chequeClearDate":"2026-11-20","onlineReference":"x"},"ignore":["id","createdAt","updatedAt","entryDate","purchaseNumber"],"save":"p2","db":true},
+ {"m":"POST","p":"/api/b2c-purchase","b":{"mode":"B2C","purchaseDate":"2026-13-01","vendorId":"x"}},
+ {"m":"POST","p":"/api/b2c-purchase","b":{"mode":"B2C","purchaseDate":"2026-11-17"}},
+ {"m":"POST","p":"/api/b2c-purchase","b":{"mode":"B2C","purchaseDate":"2026-11-17","vendorId":"x","weightKg":0}},
+ {"m":"POST","p":"/api/b2c-purchase","b":{"mode":"B2C","purchaseDate":"2026-11-17","vendorId":"x","weightKg":1,"ratePerKg":0.2}},
+ {"m":"POST","p":"/api/b2c-purchase","b":{"mode":"B2C","purchaseDate":"2026-11-17","vendorId":"x","weightKg":1,"ratePerKg":10,"paidAmount":11}},
+ {"m":"POST","p":"/api/b2c-purchase","b":{"mode":"B2C","purchaseDate":"2026-11-17","vendorId":"x","weightKg":1,"ratePerKg":10}},
+ {"m":"POST","p":"/api/b2c-purchase","b":{"mode":"B2B","purchaseDate":"2026-11-17","vendorId":"cmosnguaz008f6mjt8j2ezuyv","weightKg":1,"ratePerKg":10}},
+ {"p":"/api/b2c-purchase/{{ID:p1}}?mode=B2C","ignore":["id","createdAt","updatedAt","entryDate","purchaseNumber","reference","paymentNumber","paymentId","b2cPurchaseId","journalEntryId","accountId"]},
+ {"p":"/api/b2c-purchase/{{ID:p1}}?mode=B2B"},
+ {"m":"PUT","p":"/api/b2c-purchase/{{ID:p1}}?mode=B2C","b":{"weightKg":"1000","paidAmount":5000,"paymentMethod":"ONLINE","paymentAccountId":"cmovjpifr00al4ijth7kga42z","onlineReference":"TX-9","notes":"edited-{{S}}"},"ignore":["id","createdAt","updatedAt","entryDate","purchaseNumber"],"db":true},
+ {"m":"PUT","p":"/api/b2c-purchase/{{ID:p1}}?mode=B2C","b":{"paidAmount":0,"vehicleId":null,"purchaseDate":"2026-11-16"},"ignore":["id","createdAt","updatedAt","entryDate","purchaseNumber"],"db":true},
+ {"m":"PUT","p":"/api/b2c-purchase/{{ID:p1}}?mode=B2C","b":{"paidAmount":9999999}},
+ {"m":"DELETE","p":"/api/b2c-purchase/{{ID:p2}}?mode=B2C","ignore":["id","createdAt","updatedAt","entryDate","purchaseNumber"],"db":true},
+ {"m":"DELETE","p":"/api/b2c-purchase/{{ID:p2}}?mode=B2C"}
+]

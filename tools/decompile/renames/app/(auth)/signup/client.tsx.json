@@ -1,0 +1,24 @@
+{
+ "*": {
+  "x": "signupSchema",
+  "e": "values"
+ },
+ "SignupClient": {
+  "t": "isLoading",
+  "r": "setIsLoading",
+  "c": "isChecking",
+  "g": "setIsChecking",
+  "y": "companyName",
+  "j": "setCompanyName",
+  "P": "checkSystemStatus",
+  "C": "onSubmit"
+ },
+ "SignupClient>C": {
+  "t": "values"
+ },
+ "SignupClient>P": {
+  "t": "settingsResponse",
+  "r": "signupResponse",
+  "e": "name"
+ }
+}

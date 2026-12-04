@@ -1,0 +1,3 @@
+{"*": {"j": "loginSchema"},
+ "LoginClient": {"a#1": "isLoading", "t#1": "setIsLoading", "o": "isInitializing", "b": "setIsInitializing", "y": "companyName", "w": "setCompanyName", "N": "showPassword", "k": "setShowPassword", "a#2": "settingsResponse", "t#2": "adminCheckResponse", "_": "onSubmit", "e": "visible"},
+ "LoginClient>_": {"a": "values", "e": "errorBody"}}

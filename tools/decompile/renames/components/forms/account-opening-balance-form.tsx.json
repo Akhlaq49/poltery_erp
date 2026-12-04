@@ -1,0 +1,2 @@
+{"AccountOpeningBalanceForm": {"A": "isSaving", "I": "setIsSaving", "M": "isLoadingDetails", "T": "setIsLoadingDetails", "O": "date", "P": "setDate", "$": "contextMode", "F": "activeMode", "B": "isEditing", "z": "accountId", "K": "resetForm", "G": "onSubmit", "L": "accountOptions", "e#1": "account", "X": "title", "e#2": "nextOpen", "e#3": "selected", "e#4": "value"},
+ "AccountOpeningBalanceForm>G": {"e": "values", "t": "amount"}}

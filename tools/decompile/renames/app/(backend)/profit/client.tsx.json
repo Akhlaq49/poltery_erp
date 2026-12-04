@@ -1,0 +1,6 @@
+{"*": {"C": "Spinner", "S": "filtersFromQuery", "k": "normalizeFilters", "I": "parseDateValue"},
+ "k": {"e": "filters"},
+ "I": {"e": "value"},
+ "ProfitClient": {"W": "canExport", "q": "modeLabel", "B": "initialFilterState", "E": "initialAppliedFilters", "R": "draftFilters", "F": "setDraftFilters", "J": "appliedFilters", "$": "setAppliedFilters", "Z": "report", "H": "setReport", "K": "isUpdating", "U": "setIsUpdating", "V": "requestIdRef", "e#1": "filters", "Y": "draftDate", "T": "draftFromDate", "Q": "draftToDate", "X": "appliedDate", "ee": "appliedFromDate", "et": "appliedToDate", "er": "applyFilters", "en": "getSummaryRows", "ea": "getExportColumns", "e#2": "lifetimeFilters", "e#3": "nextMode", "e#4": "selectedMode", "e#5": "lifetimeFilters", "e#6": "previous", "e#7": "previous", "e#8": "date", "t#1": "nextFilters", "e#9": "date", "t#2": "nextFilters", "e#10": "date", "t#3": "nextFilters"},
+ "ProfitClient>er": {"e#1": "nextFilters", "t#1": "params", "r": "normalized", "n": "searchParams", "a": "query", "s": "requestId", "e#2": "queryString", "t#2": "url"},
+ "ProfitClient>ea>accessor": {"e": "row"}}

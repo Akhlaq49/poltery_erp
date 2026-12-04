@@ -1,0 +1,7 @@
+{"*": {"N": "VendorList", "Comp": "AddVendorButton"},
+ "N": {"u": "editingVendor", "g": "setEditingVendor", "v": "openingBalanceVendor", "y": "setOpeningBalanceVendor", "f": "isFormOpen", "w": "setIsFormOpen", "b": "isOpeningBalanceOpen", "C": "setIsOpeningBalanceOpen", "S": "archiveId", "A": "setArchiveId", "k": "archiveName", "$": "setArchiveName", "E": "canEdit", "T": "canDelete", "O": "isAdmin", "e#1": "vendor", "e#2": "open", "e#3": "open", "e#4": "open"},
+ "Comp": {"e": "open", "s": "setOpen"},
+ "VendorsClient": {"I": "isSearching", "q": "setIsSearching", "H": "showFilters", "L": "setShowFilters", "M": "searchValue", "Q": "setSearchValue", "U": "canCreate", "W": "canExport", "Z": "totalPages", "G": "cityFilter", "X": "cityOptions", "e#1": "city", "K": "activeFilterCount", "e#2": "count", "s#1": "active", "ee": "handleDelete", "es": "getExportColumns", "ea": "handleExportExcel", "el": "handleExportPDF", "e#3": "event", "s#2": "value", "a": "timeout", "e#4": "value", "e#5": "nextPage", "e#6": "nextSize"},
+ "VendorsClient>ee": {"e": "id"},
+ "VendorsClient>es>accessor": {"e": "vendor"},
+ "VendorsClient>el": {"s": "headerLines"}}

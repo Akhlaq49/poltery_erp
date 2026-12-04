@@ -1,0 +1,9 @@
+{"*": {"Comp6": "ThemeToggle", "J": "SEARCH_CATEGORIES", "F": "GlobalSearch", "Z": "STATIC_FORM_ACTIONS", "X": "QuickActions", "Comp4": "BusinessModeSwitcher", "Comp5": "NotificationBell", "Comp8": "Avatar", "Comp7": "AvatarFallback"},
+ "F": {"s#1": "query", "r": "setQuery", "l": "isLoading", "i": "setIsLoading", "o": "results", "c": "setResults", "d": "selectedTypes", "u": "setSelectedTypes", "x": "performSearch", "f": "getCategoryColor",
+   "e#1": "category", "e#2": "term", "a#1": "types", "t": "typeParam", "e#3": "timer", "a#2": "handleRefresh", "e#4": "event", "e#5": "category", "a#3": "categoryId", "e#6": "previous", "e#7": "id", "e#8": "result", "a#4": "resultType", "s#2": "matchedCategory", "Comp": "ResultIcon", "e#9": "category"},
+ "F>f": {"e": "type", "a#1": "category", "a#2": "category"},
+ "X": {"s": "deps", "r": "setDeps", "l": "isLoadingDeps", "i": "setIsLoadingDeps", "o": "activeAction", "c": "setActiveAction", "u": "isSearchOpen", "L": "setIsSearchOpen", "M": "selectedRecord", "D": "setSelectedRecord", "z": "isVendorFormOpen", "$": "setIsVendorFormOpen", "B": "isVehicleFormOpen", "V": "setIsVehicleFormOpen", "_": "isCustomerFormOpen", "J": "setIsCustomerFormOpen", "ee": "isEmployeeFormOpen", "ea": "setIsEmployeeFormOpen", "et": "canEditCashBank", "es": "canEditLedger", "er": "refreshDeps", "en": "actions",
+   "e#1": "openSearch", "a": "action", "e#2": "action", "e#3": "action", "e#4": "open", "e#5": "open", "e#6": "open", "e#7": "open", "e#8": "open", "e#9": "open", "e#10": "open", "e#11": "open", "e#12": "open", "e#13": "result", "e#14": "open", "e#15": "open", "e#16": "open", "e#17": "open"},
+ "Comp4": {"Comp2": "ModeIcon", "t": "option", "Comp3": "OptionIcon"},
+ "Comp5": {"e#1": "interval", "e#2": "notification"},
+ "Header": {"t": "initials", "e": "word", "s": "exitImpersonation", "r": "handleLogout"}}

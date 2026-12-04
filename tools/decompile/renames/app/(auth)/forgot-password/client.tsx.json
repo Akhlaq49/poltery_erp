@@ -1,0 +1,3 @@
+{"*": {"b": "forgotPasswordSchema"},
+ "ForgotPasswordClient": {"t": "isLoading", "a": "setIsLoading", "o": "companyName", "g": "setCompanyName", "j": "onSubmit"},
+ "ForgotPasswordClient>j": {"t": "values"}}

@@ -1,0 +1,13 @@
+import puppeteer from "puppeteer-core";
+import { mkdirSync } from "fs"; mkdirSync("shots", { recursive: true });
+const browser = await puppeteer.launch({ executablePath: "C:/Program Files/Google/Chrome/Application/chrome.exe", headless: true, args: ["--no-sandbox"] });
+const page = await browser.newPage();
+page.on("console", m => console.log("console." + m.type(), m.text().slice(0, 400)));
+page.on("pageerror", e => console.log("PAGEERROR", (e.stack || e.message).slice(0, 1500)));
+page.on("requestfailed", r => console.log("REQFAIL", r.url()));
+await page.goto(process.argv[2], { waitUntil: "networkidle2" });
+await new Promise(r => setTimeout(r, 1500));
+console.log("URL", page.url());
+console.log("BODY", (await page.evaluate(() => document.body.innerHTML)).slice(0, 600));
+await page.screenshot({ path: "shots/dbg.png" });
+await browser.close();

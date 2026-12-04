@@ -1,0 +1,2 @@
+{"BulkImportDialog": {"a#1": "open", "b": "setOpen", "j": "file", "v": "setFile", "g": "isImporting", "N": "setIsImporting", "k": "handleImport", "t": "templateBlob", "a#2": "url", "s": "link", "e": "event"},
+ "BulkImportDialog>k": {"t": "formData"}}
