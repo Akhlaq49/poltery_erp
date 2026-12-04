@@ -8,6 +8,7 @@ frontend/dist/
 # secrets and local state
 .env
 .env.*
+!.env.example
 tools/cookie-*.txt
 tools/shots*/
 

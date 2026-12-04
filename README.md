@@ -111,7 +111,7 @@ needed. Backups made by the original app (pg_dump format) cannot be restored int
 ## Run
 
 The API reads `ConnectionStrings__Poultry` or `SQLSERVER_CONNECTION` (a SQL Server connection string) from the
-environment or from the nearest `.env` in the current folder or a parent folder. Like the original, it also uses
+environment or from the nearest `.env` in the current folder or a parent folder (template: `backend/.env.example`). Like the original, it also uses
 `JWT_SECRET`, `SMTP_*`, `GOOGLE_DRIVE_*`, `DRIVE_TOKEN_ENCRYPTION_KEY` and `NEXT_PUBLIC_APP_URL`. Never commit `.env`.
 For diagnostics, `POULTRY_TRACE_EXCEPTIONS=1` writes every exception to stderr.
 
